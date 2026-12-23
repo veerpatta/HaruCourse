@@ -58,6 +58,35 @@ Use the activity authority in src/apprenticeship.ts and journey authority in src
 
 Keep the established cream/green/serif style. Use concise teaching and a guided Learn → Do → Check → Your work reader for existing and future lessons. Show exact actions and expected outputs; put deeper explanation in optional details. Main navigation is Learn, Course map and My work; Account holds utilities. Follow docs/COURSE-AUTHORING.md for the shared content model and generated baseline/lesson documents. Preserve original vision, IDs, records and bookmarks.
 
+<!-- BEGIN:dev-workflow -->
+# Default development workflow (owner, 23 December 2026)
+
+The owner's default for all his software is **Discover → Build → Prove → Release and improve**. The full
+method lives in one place, his Notion page [AI Software Development Workflow](https://app.notion.com/p/43db9c8fd93181e9ae32dc5a7791b6fe)
+(private). Read it when you can reach it; if you can't, say so in one line and follow this summary.
+Where the two differ, the rules in this repository win.
+
+- **Discover.** Find the real problem before the asked-for solution, and say so when there is a better one. For a
+  meaningful feature compare a simple, a balanced and an ambitious option, recommend one, and write down what
+  success and failure look like. Don't widen the approved scope silently.
+- **Build.** Reproduce a bug before fixing its root cause. Make the smallest complete change, with its tests and its
+  loading, empty, error and recovery states. Decide routine, reversible things yourself.
+- **Prove.** Have a reviewer with fresh context check a meaningful change against the original request and the actual
+  diff, then fix and recheck. Record each check as passed, failed, blocked or not run. Never call an unrun check
+  passed, and say so when no independent review was possible.
+- **Release and improve.** Follow this repository's release rules. Check the live result only where that is allowed.
+  Turn a repeated mistake into a test or a rule.
+- **Scale it to the risk.** Cosmetic: light. Normal: all four steps. Major: more research, a prototype, a separate
+  evaluation. Money, personal data, sign-in, permissions and database migrations: the strictest checks here, and the
+  owner's authorisation where these rules ask for it.
+- **Report** meaningful work briefly: what changed and why this way, improvements noticed, what was independently
+  reviewed, checks that passed, what is unverified, ready to merge or not, ready to roll out or not, live status, and
+  the next best improvement.
+
+**In this repository:** "HaruCourse agent instructions" below holds the content contract and
+the checks. The dated notes above say what is approved. A release still needs the creator's approval.
+<!-- END:dev-workflow -->
+
 # HaruCourse agent instructions
 
 ## Beginner teaching audit — 7 September 2026
